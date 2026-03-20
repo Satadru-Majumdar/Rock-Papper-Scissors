@@ -9,18 +9,7 @@
         Rock Paper Scissors
       </p>
       <button onclick="
-        comMove=''
-        randomnum=Math.random();
-        if (randomnum>=0 && randomnum<1/3){
-          comMove='Rock';
-        }
-        else if(randomnum>=1/3 && randomnum<2/3){
-          comMove='Paper';
-        }
-        else if(randomnum>=2/3 && randomnum<1){
-          comMove='Scissors';
-        }
-        console.log(comMove);
+        compick();
         result='';
         if(comMove==='Rock'){
           result='Tie';
@@ -37,18 +26,7 @@
         Rock
       </button>
       <button onclick="
-        comMove=''
-        randomnum=Math.random();
-        if (randomnum>=0 && randomnum<1/3){
-          comMove='Rock';
-        }
-        else if(randomnum>=1/3 && randomnum<2/3){
-          comMove='Paper';
-        }
-        else if(randomnum>=2/3 && randomnum<1){
-          comMove='Scissors';
-        }
-        console.log(comMove);
+        compick();
         result='';
         if(comMove==='Rock'){
           result='You Win.';
@@ -64,18 +42,7 @@
         Paper
       </button>
       <button onclick="
-        comMove=''
-        randomnum=Math.random();
-        if (randomnum>=0 && randomnum<1/3){
-          comMove='Rock';
-        }
-        else if(randomnum>=1/3 && randomnum<2/3){
-          comMove='Paper';
-        }
-        else if(randomnum>=2/3 && randomnum<1){
-          comMove='Scissors';
-        }
-        console.log(comMove);
+        compick();
         result='';
         if(comMove==='Rock'){
           result='You Lose.';
@@ -91,6 +58,20 @@
         Scissors
       </button>
       <script>
+        comMove='';
+        function compick(){
+        randomnum=Math.random();
+        if (randomnum>=0 && randomnum<1/3){
+          comMove='Rock';
+        }
+        else if(randomnum>=1/3 && randomnum<2/3){
+          comMove='Paper';
+        }
+        else if(randomnum>=2/3 && randomnum<1){
+          comMove='Scissors';
+        }
+        console.log(comMove);
+        }
 
       </script>
     </body>
