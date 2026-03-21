@@ -9,55 +9,67 @@
         Rock Paper Scissors
       </p>
       <button onclick="
-        compick();
-        result='';
-        if(comMove==='Rock'){
-          result='Tie';
-        }
-        else if(comMove==='Paper'){
-          result='You Lose.';
-        }
-        else if(comMove==='Scissors'){
-          result='You Win.';
-        }
-        alert(`You picked Rock. Computer picked ${comMove}. ${result}`);
-        
+        playergame('Rock');
         ">
         Rock
       </button>
       <button onclick="
-        compick();
-        result='';
-        if(comMove==='Rock'){
-          result='You Win.';
-        }
-        else if(comMove==='Paper'){
-          result='Tie.';
-        }
-        else if(comMove==='Scissors'){
-          result='You Lose.';
-        }
-        alert(`You picked Paper. Computer picked ${comMove}. ${result}`);
+        playergame('Paper');
       ">
         Paper
       </button>
       <button onclick="
-        compick();
-        result='';
-        if(comMove==='Rock'){
-          result='You Lose.';
-        }
-        else if(comMove==='Paper'){
-          result='You Win.';
-        }
-        else if(comMove==='Scissors'){
-          result='Tie.';
-        }
-        alert(`You picked Scissors. Computer picked ${comMove}. ${result}`);
+        playergame('Scissors');
       ">
         Scissors
       </button>
       <script>
+        function playergame(playermove){
+        if(playermove==='Scissors'){
+          compick();
+          result='';
+          if(comMove==='Rock'){
+            result='You Lose.';
+          }
+          else if(comMove==='Paper'){
+            result='You Win.';
+          }
+          else if(comMove==='Scissors'){
+            result='Tie.';
+          }
+          alert(`You picked ${playermove}. Computer picked ${comMove}. ${result}`);
+          }
+        else if(playermove==='Rock'){
+           compick();
+          result='';
+          if(comMove==='Rock'){
+            result='Tie';
+          }
+          else if(comMove==='Paper'){
+            result='You Lose.';
+          }
+          else if(comMove==='Scissors'){
+            result='You Win.';
+          }
+          alert(`You picked ${playermove}. Computer picked ${comMove}. ${result}`);
+        }
+        else if(playermove==='Paper'){
+          compick();
+          result='';
+          if(comMove==='Rock'){
+            result='You Win.';
+          }
+          else if(comMove==='Paper'){
+            result='Tie.';
+          }
+          else if(comMove==='Scissors'){
+            result='You Lose.';
+          }
+          alert(`You picked ${playermove}. Computer picked ${comMove}. ${result}`);
+        }
+      }
+
+        
         comMove='';
         function compick(){
         randomnum=Math.random();
